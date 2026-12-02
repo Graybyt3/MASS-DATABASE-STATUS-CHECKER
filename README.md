@@ -1,7 +1,7 @@
 # 💚 GRAYBYTE DB STATUS CHECKER 💚
 
 
-![Preview](https://raw.githubusercontent.com/Graybyt3/MASS-DATABASE-STATUS-CHECKER/refs/heads/main/mass-check.png)
+![Preview](https://raw.githubusercontent.com/Graybyt3/MASS-DATABASE-STATUS-CHECKER/refs/heads/main/check.png)
 
 __A powerful PHP-based tool for checking the status of MySQL databases, offering both single and bulk (mass) checking capabilities. Built with real-time feedback using Server-Sent Events (SSE) and a responsive HTML interface, this script is designed for educational and ethical use by security professionals and developers.__
 
