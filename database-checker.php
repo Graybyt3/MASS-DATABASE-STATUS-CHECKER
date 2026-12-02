@@ -182,10 +182,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .form-label {
             color: #3dff00;
             font-weight: bold;
-            font-size: 1rem;
+            font-size: 1.2rem;
             margin-bottom: 20px;
             display: block;
-            text-transform: uppercase;
         }
 
         .form-group {
@@ -470,8 +469,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <!-- MASS MODE -->
             <div id="massMode">
                 <div class="form-group">
-                    <label class="form-label" for="massConfig">MASS CONFIG (host|database|user|password) — one per
-                        line</label>
+                    <label class="form-label" for="massConfig">207.154.250.24|gray_|gray_|gray_</label>
                     <textarea id="massConfig" name="massConfig" placeholder="192.168.0.1|database_name|db_user|db_password
 10.0.0.5|site1_db|wpuser|pass123
 db.example.com|main_db|admin|strongpass"></textarea>
